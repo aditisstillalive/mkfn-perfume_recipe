@@ -33,7 +33,7 @@ const totalDrops = FORMULA.reduce((s, n) => s + n.drops, 0);
 
 const drops = FORMULA.map((n) => `${n.name} ${n.drops}`).join(", ");
 const recipe =
-  `Madam Moiselle DIY, 20%: 8ml perfumer's alcohol + drops ` +
+  `Madam Moiselle DIY, 20%: 8ml perfumer's alcohol + drops: ` +
   `${drops}. ` +
   `Age 4wk dark, shake weekly, filter. ` +
   `Patch-test; flammable.`;
