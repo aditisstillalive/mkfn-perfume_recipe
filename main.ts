@@ -18,7 +18,7 @@ const FORMULA: Note[] = [
   { name: "orange", drops: 4, tier: "top" },
   { name: "mandarin", drops: 3, tier: "top" },
   { name: "neroli", drops: 2, tier: "top" }, // orange blossom
-  { name: "rose", drops: 4, tier: "heart" },
+  { name: "Turkish rose", drops: 4, tier: "heart" }, // pass 2: name the listed note exactly
   { name: "jasmine", drops: 3, tier: "heart" },
   { name: "ylang", drops: 1, tier: "heart" },
   { name: "mimosa", drops: 1, tier: "heart" },
@@ -33,7 +33,7 @@ const totalDrops = FORMULA.reduce((s, n) => s + n.drops, 0);
 
 const drops = FORMULA.map((n) => `${n.name} ${n.drops}`).join(", ");
 const recipe =
-  `Madam Moiselle DIY, 20% EDP: 8ml perfumer's alcohol + drops ` +
+  `Madam Moiselle DIY, 20%: 8ml perfumer's alcohol + drops ` +
   `${drops}. ` +
   `Age 4wk dark, shake weekly, filter. ` +
   `Patch-test; flammable.`;
